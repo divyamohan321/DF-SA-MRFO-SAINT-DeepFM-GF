@@ -34,11 +34,8 @@ The dataset is not included in this repository. Download `Pregnancy_Prediction_D
 - Optuna, SHAP
 - Matplotlib, Seaborn
 
-Install all dependencies with:
 
-```bash
-pip install -r requirements.txt
-```
+
 
 The experiments were run on Google Colab with an NVIDIA Tesla T4 GPU.
 
@@ -52,10 +49,6 @@ The experiments were run on Google Colab with an NVIDIA Tesla T4 GPU.
 - Small numerical differences may occur when running on different hardware or library versions.
 
 ---
-
-## License
-
-This project is released under the [MIT License](LICENSE).
 
 ---
 
